@@ -1,0 +1,3 @@
+[submodule "designcraft"]
+	path = designcraft
+	url = https://github.com/seanth/designcraft-web
